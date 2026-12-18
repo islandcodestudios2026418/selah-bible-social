@@ -1,8 +1,7 @@
 # Proposal: Community Scripture Sharing Feature for YouVersion
 
 ## Contact Information
-**From:** Joshua Chen  
-**Email:** [your email]  
+**From:** islandcodestudios2026418 (GitHub)  
 **GitHub:** https://github.com/islandcodestudios2026418/selah-bible-social  
 **Date:** September 12, 2026
 
